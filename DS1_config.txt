@@ -1,0 +1,43 @@
+# Dataset Configuration File
+# Lines starting with '#' are comments and are ignored.
+# Format: key = value
+
+dataset_name    = DS1
+
+imu_file        = Datasets\DS1\RLG.txt
+gnss_file       = Datasets\DS1\NEO_1.txt
+
+# 1-based start indices (will be converted to 0-based internally)
+imu_start_idx   = 821
+gnss_start_idx  = 8
+
+imu_rate        = 200
+gnss_rate       = 1
+
+# GNSS column layout (0-based column indices in the CSV/TXT file)
+# DS2: time=col0, lat=col1, lon=col2, h=col3, vn=col4, ve=col5
+gnss_col_time   = 0
+gnss_col_lat    = 1
+gnss_col_lon    = 2
+gnss_col_h      = 3
+gnss_col_vn     = 4
+gnss_col_ve     = 5
+
+# Yaw override: set to 'auto' for gyro-computed yaw, or a numeric value in degrees
+yaw_override    = auto
+
+# Lever arm: GNSS antenna w.r.t. IMU in body frame, x y z in metres
+lever_arm       = 0.0, 0.0, -1.0
+
+# Outage intervals: each line is "start_time, end_time"
+# Add as many as needed
+outage_intervals_count = 9
+outage_0  = 473150, 473170
+outage_1  = 473250, 473270
+outage_2  = 473350, 473370
+outage_3  = 473450, 473470
+outage_4  = 473540, 473570
+outage_5  = 473650, 473670
+outage_6  = 473750, 473770
+outage_7  = 474050, 474070
+outage_8  = 474150, 474170
